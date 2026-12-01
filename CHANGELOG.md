@@ -7,6 +7,9 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/) esas alınara
 - Uygulamanın CDN'den yüklediği kütüphaneler, testlerde kullanılan sürümlerle eşitlendi: `@anthropic-ai/sdk` 1.14.0, `jszip` 3.10.2.
 - Service worker önbelleği `dogal-kalem-v2` oldu; eski kütüphane kopyaları temizlenir.
 
+### Düzeltildi
+- Sınav sayfası telefonda 5px yana taşıyordu: tablodaki ekran okuyucu etiketi (`.sr-only`) kaydırılabilir tablo kutusunun dışına çıkıyordu. `.table-wrap` artık `position: relative`.
+
 ### Güvenlik
 - `cross-spawn` 7.1.2 sürümüne yükseltildi (ESLint üzerinden gelen geliştirme bağımlılığı; Windows'ta komut enjeksiyonu açığı, Dependabot uyarısı #2).
 
