@@ -7,8 +7,8 @@ const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const APP_URL = 'file://' + path.join(ROOT, 'index.html');
 const CACHE = path.join(__dirname, '.cache');
-const SDK_URL = 'https://cdn.jsdelivr.net/npm/@anthropic-ai/sdk@1.3.0/+esm';
-const JSZIP_URL = 'https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js';
+const SDK_URL = 'https://cdn.jsdelivr.net/npm/@anthropic-ai/sdk@1.14.0/+esm';
+const JSZIP_URL = 'https://cdn.jsdelivr.net/npm/jszip@3.10.2/dist/jszip.min.js';
 
 /** SDK'yı tarayıcı için tek bir ESM dosyasına paketler (CDN'deki +esm sürümünün yerel karşılığı). */
 function sdkBundle() {

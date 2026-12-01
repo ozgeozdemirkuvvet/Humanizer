@@ -9,7 +9,7 @@
 import { READ_SCHEMA, EVAL_SCHEMA, normalizeRead, normalizeEval } from './schemas.js';
 import { READ_SYSTEM, READ_SYSTEM_FREEFORM, readUserContent, evalSystem, evalUserText } from './prompts.js';
 
-export const SDK_URL = 'https://cdn.jsdelivr.net/npm/@anthropic-ai/sdk@1.3.0/+esm';
+export const SDK_URL = 'https://cdn.jsdelivr.net/npm/@anthropic-ai/sdk@1.14.0/+esm';
 export const DEFAULT_MODEL = 'claude-opus-5-5';
 export const MODELS = [
   { id: 'claude-opus-5-5', label: 'Claude Opus 5.5 (önerilen)' },
