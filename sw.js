@@ -2,7 +2,7 @@
 // - Uygulama dosyaları: önce ağ, olmazsa önbellek (güncellemeler hemen gelir)
 // - Sabit sürümlü CDN kütüphaneleri: önce önbellek (sürüm değişmez)
 // - api.anthropic.com: asla önbelleğe alınmaz
-const CACHE = 'dogal-kalem-v1';
+const CACHE = 'dogal-kalem-v2';
 const APP = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', e => {

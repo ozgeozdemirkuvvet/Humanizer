@@ -2,6 +2,11 @@
 
 Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/) esas alınarak tutulur.
 
+## [Yayımlanmadı]
+### Değişti
+- Uygulamanın CDN'den yüklediği kütüphaneler, testlerde kullanılan sürümlerle eşitlendi: `@anthropic-ai/sdk` 1.14.0, `jszip` 3.10.2.
+- Service worker önbelleği `dogal-kalem-v2` oldu; eski kütüphane kopyaları temizlenir.
+
 ## [1.1.0] - 2026-11-18
 ### Eklendi
 - "Örnek metinle dene" düğmesi (TR/EN). Analiz, API anahtarı olmadan denenebilir.
