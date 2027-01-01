@@ -11,7 +11,7 @@
     "test:sinav": "node --test sinav/tests/*.test.mjs"
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "1.14.0",
+    "@anthropic-ai/sdk": "1.25.0",
     "@eslint/js": "^9.39.5",
     "axe-core": "^4.14.1",
     "esbuild": "0.28.2",
@@ -19,7 +19,7 @@
     "eslint-plugin-html": "^8.2.1",
     "globals": "^16.5.0",
     "jszip": "3.10.2",
-    "playwright": "1.65.1"
+    "playwright": "1.66.1"
   },
   "license": "UNLICENSED",
   "author": "Özge ÖZDEMİR KUVVET"
